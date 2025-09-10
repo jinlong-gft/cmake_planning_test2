@@ -1,0 +1,20 @@
+[
+{
+  "directory": "E:/FlFile/cmake_planning_test2/build",
+  "command": "E:\\x86_64-15.2.0-release-posix-seh-ucrt-rt_v13-rev0\\mingw64\\bin\\g++.exe -Dcommon_EXPORTS @CMakeFiles/common.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\common.dir\\src\\pnc_map.cpp.obj -c E:\\FlFile\\cmake_planning_test2\\src\\pnc_map.cpp",
+  "file": "E:/FlFile/cmake_planning_test2/src/pnc_map.cpp",
+  "output": "CMakeFiles/common.dir/src/pnc_map.cpp.obj"
+},
+{
+  "directory": "E:/FlFile/cmake_planning_test2/build",
+  "command": "E:\\x86_64-15.2.0-release-posix-seh-ucrt-rt_v13-rev0\\mingw64\\bin\\g++.exe -Dcommon_EXPORTS @CMakeFiles/common.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\common.dir\\src\\prosess.cpp.obj -c E:\\FlFile\\cmake_planning_test2\\src\\prosess.cpp",
+  "file": "E:/FlFile/cmake_planning_test2/src/prosess.cpp",
+  "output": "CMakeFiles/common.dir/src/prosess.cpp.obj"
+},
+{
+  "directory": "E:/FlFile/cmake_planning_test2/build",
+  "command": "E:\\x86_64-15.2.0-release-posix-seh-ucrt-rt_v13-rev0\\mingw64\\bin\\g++.exe  @CMakeFiles/planning_main.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\planning_main.dir\\planning_main.cpp.obj -c E:\\FlFile\\cmake_planning_test2\\planning_main.cpp",
+  "file": "E:/FlFile/cmake_planning_test2/planning_main.cpp",
+  "output": "CMakeFiles/planning_main.dir/planning_main.cpp.obj"
+}
+]
